@@ -1,0 +1,6 @@
+discord.py
+groq
+aiosqlite
+loguru
+aiohttp
+python-dotenv
